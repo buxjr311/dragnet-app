@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="https://dragnet.buxjr.com/img/appstream/scanner-dark-oblique.png" alt="Dragnet's 3D view: every network as a veil standing on its channel, beside the network list" width="900">
+  <img src="hero.webp" alt="Dragnet's 3D view of the 2.4 GHz band: every network a translucent veil standing on its channel, stacked by signal strength, beside the network list" width="900">
 </p>
 
 ---
